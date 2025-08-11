@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Blog</title>
+    <link rel="stylesheet" href="css/blog.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+      <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+
+                    <h2>Beldhari Swapna</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                    <a href="blog.html" class="nav-link active">Blog</a>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <header>
+            
+            <h1><span class="floating-icon"><i class="fas fa-feather-alt"></i></span> Professional Blog</h1>
+            <p class="tagline">Share your thoughts with the world</p>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active"><i class="fas fa-home"></i> Home</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <section class="blog-form-section">
+            <h2><i class="fas fa-edit"></i> Create New Post</h2>
+            <form id="blogForm">
+                <div class="form-group">
+                    <label for="blogTitle"><i class="fas fa-heading"></i> Title</label>
+                    <input type="text" id="blogTitle" placeholder="Enter an engaging title..." required>
+                </div>
+                <div class="form-group">
+                    <label for="blogContent"><i class="fas fa-paragraph"></i> Content</label>
+                    <textarea id="blogContent" placeholder="Share your thoughts and ideas..." rows="6" required></textarea>
+                </div>
+                <button type="submit"><i class="fas fa-paper-plane"></i> Publish Post</button>
+            </form>
+        </section>
+        
+        <section class="blog-posts-section">
+            <h2><i class="fas fa-book-open"></i> Blog Posts</h2>
+            <div id="blogPosts" class="blog-posts-container">
+                <!-- Blog posts will be displayed here -->
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Professional Blog. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+    </footer>
+
+    <script src="js/blog.js"></script>
+</body>
+</html>
